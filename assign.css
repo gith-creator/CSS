@@ -1,0 +1,47 @@
+/* 1.Basic inheritance */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+/* 2. Cascade - same specificity, later rule wins */
+h1 {
+    color: blue;
+}
+/* 3. specificity - more specific selector wins */
+#main-title {
+    color: red;
+}
+/* 4. Important rule - overrides other rules */
+p {
+    color: green !important;
+}
+/* 5. Inline style - overrides external and internal styles */
+/* Note: Inline styles are added directly in the HTML element, e.g., <p style="color: purple;"> */
+/* 6. Universal selector */
+* {
+    box-sizing: border-box;
+} 
+/* 7. Grouping selectors */
+h2, h3, h4 {
+    font-weight: normal;
+}   
+/* 8. Descendant selector */
+nav a {
+    text-decoration: none;
+}   
+/* 9. Child selector */
+ul > li {
+    list-style-type: square;
+}
+/* 10. Adjacent sibling selector */
+h2 + p {
+    margin-top: 0;
+}   
+/* 11. General sibling selector */
+h3 ~ p {    
+    color: gray;
+}   
+/* 12. Attribute selector */
+input[type="text"] {
+    border: 1px solid #ccc;
+}
